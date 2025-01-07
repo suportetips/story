@@ -8,3 +8,7 @@ cap 4
 
 
 Continuação pelo fork do cap4, em conta aulatips
+
+---------//----
+
+Estudos sobre fork e pull request ...
